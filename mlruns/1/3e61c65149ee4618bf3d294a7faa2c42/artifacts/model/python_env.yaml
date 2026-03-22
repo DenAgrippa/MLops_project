@@ -1,0 +1,7 @@
+python: 3.11.15
+build_dependencies:
+- pip==24.0
+- setuptools==68.2.0
+- wheel
+dependencies:
+- -r requirements.txt

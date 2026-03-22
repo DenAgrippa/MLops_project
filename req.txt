@@ -1,0 +1,11 @@
+scikit-learn==1.4.2
+cloudpickle==2.2.1
+pandas
+numpy
+setuptools==68.2.0
+protobuf<=5.29.6
+sqlalchemy<2.0
+apache-airflow
+mlflow<=2.16.0
+pycaret
+flask

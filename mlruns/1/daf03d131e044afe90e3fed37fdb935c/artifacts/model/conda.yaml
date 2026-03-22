@@ -1,0 +1,8 @@
+channels:
+- conda-forge
+dependencies:
+- pip<=24.0
+- pip:
+  - mlflow
+  - pycaret==3.3.2
+name: california_housing_automl-env
