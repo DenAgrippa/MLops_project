@@ -1,4 +1,6 @@
 make_data_drift.ipynb
 /data
 dags/__pycache__
-logs.log
+ab_analysis.png
+model_logs.txt
+logs — копия.log:Zone.Identifier

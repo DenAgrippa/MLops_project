@@ -14,7 +14,7 @@ import os
 # --- КОНФИГУРАЦИЯ ---
 MLFLOW_TRACKING_URI = 'sqlite:////root/mlops_project/MLops_project/mlflow_db/mlflow.db'
 MODEL_NAME = 'california_housing_model'
-LOG_FILE = '/logs/ab_test.log'
+LOG_FILE = './logs/ab_test.log'
 
 # Настройка логирования
 os.makedirs(os.path.dirname(LOG_FILE), exist_ok=True)

@@ -1,0 +1,16 @@
+artifact_path: model
+flavors:
+  python_function:
+    env: conda.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    python_version: 3.11.15
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.4.2
+mlflow_version: 1.27.0
+model_uuid: 5f279d2c00ae4b4da7cab8b94c80ad6b
+run_id: e3bd7dc8c22e46308b09074d439003f7
+utc_time_created: '2026-03-30 13:54:32.718548'

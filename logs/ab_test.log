@@ -1,0 +1,41 @@
+2026-03-30 18:43:33,263 - INFO - setup plugin alembic.autogenerate.schemas
+2026-03-30 18:43:33,263 - INFO - setup plugin alembic.autogenerate.tables
+2026-03-30 18:43:33,264 - INFO - setup plugin alembic.autogenerate.types
+2026-03-30 18:43:33,264 - INFO - setup plugin alembic.autogenerate.constraints
+2026-03-30 18:43:33,264 - INFO - setup plugin alembic.autogenerate.defaults
+2026-03-30 18:43:33,264 - INFO - setup plugin alembic.autogenerate.comments
+2026-03-30 18:43:33,509 - INFO - Context impl SQLiteImpl.
+2026-03-30 18:43:33,510 - INFO - Will assume non-transactional DDL.
+2026-03-30 18:43:33,544 - INFO - Starting A/B Testing API...
+2026-03-30 18:43:36,259 - INFO - OK! Загружена Production модель: v1
+2026-03-30 18:43:36,274 - ERROR - !!!! Ошибка загрузки моделей: No such file or directory: './mlruns/1/879ac1bed3c940bd934a33291163d25d/artifacts/model/.'
+2026-03-30 18:43:36,274 - INFO - Traffic split: A=70%, B=30%
+2026-03-30 18:43:36,291 - WARNING -  * Debugger is active!
+2026-03-30 18:43:36,292 - INFO -  * Debugger PIN: 485-734-628
+2026-03-30 18:43:46,940 - INFO - A/B Prediction: {"timestamp": "2026-03-30T18:43:46.940587", "model_version": 1, "model_type": "A", "features": {"MedInc": 3.5, "HouseAge": 25, "AveRooms": 5.0, "AveBedrms": 1.1, "Population": 1000, "AveOccup": 3.0, "Latitude": 34.0, "Longitude": -118.0}, "prediction": 1.9081236853687666, "traffic_split": "70/30"}
+2026-03-30 18:43:46,941 - INFO - 127.0.0.1 - - [30/Mar/2026 18:43:46] "POST /predict HTTP/1.1" 200 -
+2026-03-30 18:43:52,921 - INFO - A/B Prediction: {"timestamp": "2026-03-30T18:43:52.921816", "model_version": 1, "model_type": "A", "features": {"MedInc": 3.5, "HouseAge": 25, "AveRooms": 5.0, "AveBedrms": 1.1, "Population": 1000, "AveOccup": 3.0, "Latitude": 34.0, "Longitude": -118.0}, "prediction": 1.9081236853687666, "traffic_split": "70/30"}
+2026-03-30 18:43:52,923 - INFO - 127.0.0.1 - - [30/Mar/2026 18:43:52] "POST /predict HTTP/1.1" 200 -
+2026-03-30 18:43:54,289 - INFO - 127.0.0.1 - - [30/Mar/2026 18:43:54] "[35m[1mPOST /predict HTTP/1.1[0m" 503 -
+2026-03-30 18:44:02,440 - INFO - A/B Prediction: {"timestamp": "2026-03-30T18:44:02.440772", "model_version": 1, "model_type": "A", "features": {"MedInc": 3.5, "HouseAge": 25, "AveRooms": 5.0, "AveBedrms": 1.1, "Population": 1000, "AveOccup": 3.0, "Latitude": 34.0, "Longitude": -118.0}, "prediction": 1.9081236853687666, "traffic_split": "70/30"}
+2026-03-30 18:44:02,442 - INFO - 127.0.0.1 - - [30/Mar/2026 18:44:02] "POST /predict HTTP/1.1" 200 -
+2026-03-30 18:44:04,309 - INFO - A/B Prediction: {"timestamp": "2026-03-30T18:44:04.309331", "model_version": 1, "model_type": "A", "features": {"MedInc": 3.5, "HouseAge": 25, "AveRooms": 5.0, "AveBedrms": 1.1, "Population": 1000, "AveOccup": 3.0, "Latitude": 34.0, "Longitude": -118.0}, "prediction": 1.9081236853687666, "traffic_split": "70/30"}
+2026-03-30 18:44:04,310 - INFO - 127.0.0.1 - - [30/Mar/2026 18:44:04] "POST /predict HTTP/1.1" 200 -
+2026-03-30 18:44:05,376 - INFO - A/B Prediction: {"timestamp": "2026-03-30T18:44:05.376564", "model_version": 1, "model_type": "A", "features": {"MedInc": 3.5, "HouseAge": 25, "AveRooms": 5.0, "AveBedrms": 1.1, "Population": 1000, "AveOccup": 3.0, "Latitude": 34.0, "Longitude": -118.0}, "prediction": 1.9081236853687666, "traffic_split": "70/30"}
+2026-03-30 18:44:05,377 - INFO - 127.0.0.1 - - [30/Mar/2026 18:44:05] "POST /predict HTTP/1.1" 200 -
+2026-03-30 18:44:06,272 - INFO - 127.0.0.1 - - [30/Mar/2026 18:44:06] "[35m[1mPOST /predict HTTP/1.1[0m" 503 -
+2026-03-30 18:46:01,571 - INFO - OK! Загружена Production модель: v1
+2026-03-30 18:46:01,587 - ERROR - !!!! Ошибка загрузки моделей: No such file or directory: './mlruns/1/879ac1bed3c940bd934a33291163d25d/artifacts/model/.'
+2026-03-30 18:46:01,588 - INFO - 127.0.0.1 - - [30/Mar/2026 18:46:01] "POST /reload_models HTTP/1.1" 200 -
+2026-03-30 18:49:14,102 - INFO - OK! Загружена Production модель: v1
+2026-03-30 18:49:14,114 - ERROR - !!!! Ошибка загрузки моделей: No such file or directory: './mlruns/1/879ac1bed3c940bd934a33291163d25d/artifacts/model/.'
+2026-03-30 18:49:14,118 - INFO - 127.0.0.1 - - [30/Mar/2026 18:49:14] "POST /reload_models HTTP/1.1" 200 -
+2026-03-30 18:55:00,078 - INFO - OK! Загружена Production модель: v1
+2026-03-30 18:55:00,099 - INFO - OK! Загружена Staging модель: v7
+2026-03-30 18:55:00,100 - INFO - 127.0.0.1 - - [30/Mar/2026 18:55:00] "POST /reload_models HTTP/1.1" 200 -
+2026-03-30 18:55:12,696 - INFO - A/B Prediction: {"timestamp": "2026-03-30T18:55:12.696808", "model_version": 7, "model_type": "B", "features": {"MedInc": 3.5, "HouseAge": 25, "AveRooms": 5.0, "AveBedrms": 1.1, "Population": 1000, "AveOccup": 3.0, "Latitude": 34.0, "Longitude": -118.0}, "prediction": 1.9081236853687666, "traffic_split": "70/30"}
+2026-03-30 18:55:12,698 - INFO - 127.0.0.1 - - [30/Mar/2026 18:55:12] "POST /predict HTTP/1.1" 200 -
+2026-03-30 18:55:25,874 - INFO - A/B Prediction: {"timestamp": "2026-03-30T18:55:25.873961", "model_version": 1, "model_type": "A", "features": {"MedInc": 3.5, "HouseAge": 25, "AveRooms": 5.0, "AveBedrms": 1.1, "Population": 1000, "AveOccup": 3.0, "Latitude": 34.0, "Longitude": -118.0}, "prediction": 1.9081236853687666, "traffic_split": "70/30"}
+2026-03-30 18:55:25,874 - INFO - 127.0.0.1 - - [30/Mar/2026 18:55:25] "POST /predict HTTP/1.1" 200 -
+2026-03-30 19:06:00,778 - INFO - A/B Prediction: {"timestamp": "2026-03-30T19:06:00.778365", "model_version": 1, "model_type": "A", "features": {"MedInc": 3.5, "HouseAge": 25, "AveRooms": 5.0, "AveBedrms": 1.1, "Population": 15000, "AveOccup": 3.0, "Latitude": 35.0, "Longitude": -116.0}, "prediction": 0.5129054249435049, "traffic_split": "70/30"}
+2026-03-30 19:06:00,779 - INFO - 127.0.0.1 - - [30/Mar/2026 19:06:00] "POST /predict HTTP/1.1" 200 -
